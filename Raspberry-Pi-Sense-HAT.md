@@ -11,6 +11,8 @@ The Sense HAT is an add-on board for the Raspberry Pi, packed with sensors and a
 - **Barometric Pressure**: Measures atmospheric pressure.
 - **Light and Colour**: Measures light intensity and color.
 
+<img src="[demo](https://github.com/DevaharshaM/RaspberryPiProjects/blob/inception/sensehat.png).png" alt="Background" class="center">
+
 ## Installing the Sense HAT
 
 To get started with the Sense HAT, you need to install the necessary software on your Raspberry Pi. Follow these steps:
