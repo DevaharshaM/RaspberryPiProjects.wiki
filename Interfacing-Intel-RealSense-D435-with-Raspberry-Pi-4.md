@@ -1,3 +1,6 @@
+* I am using Raspberry Pi 4 Model B.
+* Raspberry Pi is booted using 64-bit Bookworm OS. It comes with Python 3.11 as default python version. 
+
 # Pre-install Requirements
 
 Start with updating, upgrading, and installing dependencies and tools:
@@ -121,16 +124,14 @@ source ~/.bashrc
 Install OpenGL:
 
 ```sh
-sudo apt-get install python-opengl
-sudo -H pip3 install pyopengl
-sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
+pip install PyOpenGL PyOpenGL_accelerate
 ```
 
 Change Pi settings (enable OpenGL):
 
 ```sh
 sudo raspi-config
-# "7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)"
+# "7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)" (optional)
 ```
 
 VNC into the Raspberry Pi and run the built-in viewer from a terminal window:
